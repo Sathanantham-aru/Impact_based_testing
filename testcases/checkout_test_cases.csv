@@ -1,0 +1,26 @@
+TC ID,Title,Test Steps,Actual,Expected Test Result
+TC_CHECKOUT_001,Complete checkout with credit card payment,"1. Log in and add a product to cart
+2. Navigate to checkout page
+3. Fill in valid shipping address
+4. Select Credit Card as payment method
+5. Enter valid card details
+6. Click Place Order button",,Order confirmation page is displayed with a unique order ID and summary
+TC_CHECKOUT_002,Apply a valid coupon code at checkout,"1. Log in and add a product to cart
+2. Navigate to checkout page
+3. Enter a valid coupon code in the coupon field
+4. Click Apply button",,Coupon discount is applied successfully and the updated total is reflected in the order summary
+TC_CHECKOUT_003,Apply an invalid coupon code,"1. Log in and add a product to cart
+2. Navigate to checkout page
+3. Enter an expired or invalid coupon code
+4. Click Apply button",,Error message 'Invalid or expired coupon code' is displayed and total remains unchanged
+TC_CHECKOUT_004,Complete checkout with PayPal payment,"1. Log in and add a product to cart
+2. Navigate to checkout page
+3. Fill in shipping address
+4. Select PayPal as payment method
+5. Complete PayPal authentication flow",,User is redirected to PayPal and order is confirmed after successful payment
+TC_CHECKOUT_005,Checkout with missing required address fields,"1. Log in and add a product to cart
+2. Navigate to checkout page
+3. Leave required address fields empty
+4. Click Place Order button",,Validation errors are displayed for each required field — order is not placed
+TC_CHECKOUT_006,Order confirmation email received after checkout,"1. Log in and complete a full checkout with a valid email on account
+2. Wait for email delivery",,Order confirmation email is received containing the order ID and item details

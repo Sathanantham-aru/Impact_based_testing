@@ -1,0 +1,17 @@
+As a returning customer, I want discount coupons from my profile to be automatically suggested at checkout, so I don't have to remember or manually enter coupon codes.
+
+Acceptance Criteria:
+- At the checkout page, available coupons from the user's account are displayed in a dropdown or panel
+- Each coupon shows: code, discount value or percentage, and expiry date
+- User can click a single "Apply" button to apply a coupon — no typing required
+- Only one coupon can be applied per order at a time
+- Applied coupon is reflected immediately in the order summary with updated total
+- Expired or invalid coupons are not shown to the user
+- Guest users and unauthenticated users do not see the coupon suggestion panel
+- If no coupons are available, the panel is hidden or shows "No coupons available"
+
+Business Rules:
+- Coupons are retrieved from the user profile API
+- Minimum order value rules still apply when a coupon is used
+- Coupon stacking (multiple coupons per order) is not allowed
+- Coupon must be validated server-side before discount is applied

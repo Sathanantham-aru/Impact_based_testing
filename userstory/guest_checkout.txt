@@ -1,0 +1,16 @@
+As a visitor, I want to complete a purchase without creating an account, so I can buy quickly without registration overhead.
+
+Acceptance Criteria:
+- The checkout page should display a "Continue as Guest" option alongside the login option
+- Guest user must enter a valid email address to proceed — used for order confirmation
+- Guest checkout flow skips the login and registration steps entirely
+- A confirmation email is sent to the provided guest email after order placement
+- Guest user cannot view order history or track orders via account dashboard
+- Returning logged-in users are not affected — they follow the normal checkout flow
+- Guest checkout is available for all product types including physical and digital items
+
+Business Rules:
+- Email format validation is required before proceeding
+- Guest orders are stored in the database but not linked to any user account
+- Guest cannot apply account-based coupons or loyalty discounts
+- Guest session expires after the browser is closed

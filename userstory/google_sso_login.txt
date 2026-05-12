@@ -1,0 +1,17 @@
+As a user, I want to log in using my Google account (SSO) alongside the existing username/password login, so that I have a faster and more secure login option.
+
+Acceptance Criteria:
+- A "Sign in with Google" button should appear on the login page
+- Clicking the button redirects to Google OAuth consent screen
+- After successful Google authentication, user is redirected to homepage
+- The existing username/password login must continue to work unchanged
+- If the Google account email matches an existing account, user is logged in automatically
+- If the Google account email is new, a new account is created automatically
+- SSO login session should respect the same timeout rules as regular login
+- Error handling: if Google auth fails, show a clear error message on the login page
+
+Business Rules:
+- Google OAuth 2.0 protocol must be used
+- User email from Google is used as the unique identifier
+- Two-factor authentication is not required for SSO users
+- Google SSO button must be visually distinct from the standard login button

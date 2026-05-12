@@ -1,0 +1,28 @@
+TC ID,Title,Test Steps,Actual,Expected Test Result
+TC_LOGIN_001,Valid login with correct credentials,"1. Navigate to login page
+2. Enter valid username (testuser@example.com)
+3. Enter valid password
+4. Click Login button",,User is successfully logged in and redirected to homepage with welcome banner displayed
+TC_LOGIN_002,Login with incorrect password,"1. Navigate to login page
+2. Enter valid username
+3. Enter incorrect password
+4. Click Login button",,Error message 'Invalid credentials' is displayed and user remains on the login page
+TC_LOGIN_003,Login with empty username field,"1. Navigate to login page
+2. Leave username field blank
+3. Enter valid password
+4. Click Login button",,Validation error 'Username is required' is displayed below the username field
+TC_LOGIN_004,Login with empty password field,"1. Navigate to login page
+2. Enter valid username
+3. Leave password field blank
+4. Click Login button",,Validation error 'Password is required' is displayed below the password field
+TC_LOGIN_005,Remember Me checkbox functionality,"1. Navigate to login page
+2. Enter valid username and password
+3. Check the Remember Me checkbox
+4. Click Login button
+5. Close the browser and reopen it",,User is automatically logged in without re-entering credentials
+TC_LOGIN_006,Forgot Password link navigation,"1. Navigate to login page
+2. Click on the Forgot Password link",,User is redirected to the password reset page
+TC_LOGIN_007,SQL injection protection on login,"1. Navigate to login page
+2. Enter SQL injection string in username field (e.g. admin' OR 1=1--)
+3. Enter any password
+4. Click Login button",,System rejects the malicious input and displays an error message — no unauthorised access occurs

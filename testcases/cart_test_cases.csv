@@ -1,0 +1,20 @@
+TC ID,Title,Test Steps,Actual,Expected Test Result
+TC_CART_001,Add single product to cart,"1. Navigate to a product page
+2. Click the Add to Cart button",,Product is added to the cart and cart icon count increases by 1
+TC_CART_002,Update product quantity in cart,"1. Add a product to the cart
+2. Navigate to cart page
+3. Change quantity to 3 using the quantity input",,Cart quantity updates to 3 and total price recalculates correctly
+TC_CART_003,Remove a product from cart,"1. Add a product to the cart
+2. Navigate to cart page
+3. Click the Remove button next to the product",,Product is removed from the cart and the cart updates immediately
+TC_CART_004,Cart persists after page refresh,"1. Add a product to the cart
+2. Refresh the browser page",,Cart retains the added product and quantities after page refresh
+TC_CART_005,Apply promo code in cart,"1. Add a product to the cart
+2. Navigate to cart page
+3. Enter a valid promo code in the promo code field
+4. Click Apply button",,Promo discount is applied and the cart total is updated to reflect the discount
+TC_CART_006,Proceed to checkout from cart,"1. Add a product to the cart
+2. Navigate to cart page
+3. Click the Proceed to Checkout button",,User is redirected to the checkout page with the correct cart items displayed
+TC_CART_007,Empty cart state display,"1. Ensure no items are in the cart
+2. Navigate to the cart page",,Empty cart message is displayed along with a Continue Shopping button
